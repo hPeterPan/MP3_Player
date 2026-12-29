@@ -1,0 +1,35 @@
+**Objective:**
+ 
+**New parts:**
+ 
+**Wiring:**
+ 
+| OLED pin | Nano pin |
+|---|---|
+
+ 
+**Library and setup:**
+ 
+```cpp
+
+```
+
+ 
+**How it works:**
+
+ 
+**Photo of the working display:** ![IMAGE TITLE HERE](LINK TO IMAGE HERE)
+ 
+**Code:** [SKETCH TITLE HERE](LINK TO SKETCH HERE)
+ 
+**Expected result:**
+ 
+**Actual result:**
+ 
+**Problems and fixes:**
+- **Problem:**
+- **What the LED told me:**
+- **Checks done:**
+- **Cause:**
+- **Fix:**
+**Lessons learned:**
