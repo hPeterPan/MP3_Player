@@ -158,10 +158,13 @@ There is now extra code for the phases that are upcoming for the DFPlayer, that 
 - First: set up the buttons to have function with the display, the left and right navigate left and right (and wrap when necessary) and the center button selects which will call the appropriate method based on the enumeration its on. in order to know where you are on the screen, there is a bubble that appears around the selected icon.
 - Test: the screen is navigateable by using the button to move the bubble around the screen. For the middle button test the choices are functioning by selecting the icon you are on to see the screen change.
  
-**Photo/Video of the working display:** ![Phase 3 UI](Images/Phase3_Display.jpeg)
-![Video of Functionality](Images/IMG_6305.MP4)
+**Photo/Video of the working display:**                                           
+
+![Phase 3 UI](Images/Phase3_Display.jpeg)
  
-**Code:** [new ui sketch](Firmware/Sketch_MP3_PLayer_UI.ino)
+**Code:** 
+[new ui sketch](Firmware/Sketch_MP3_PLayer_UI.ino)
+**Old Code:**
 [ditched sketch that uses bitmap](Firmware/MP3_Player_Toggles.ino)
  
 **Expected result:** The left and right buttons navigate around the screen and change the volume (when on the volume screen), and the center button selects the mode it is currently pointing to. The screen should change and be fluid as the buttons are being pressed.
