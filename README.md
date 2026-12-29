@@ -137,15 +137,61 @@ The arguments are clock, data, CS, DC, and reset. Software SPI toggles the pins 
  
 ## Phase 3: Navigate on the Display
  
-**Objective:** Use the three buttons to move through a menu on the display.
+**Objective:** Create new display icons and screens. Build from phase 1 and use the three buttons to move through a menu on the display.
  
-Coming soon.
+**New parts:** None
  
+**Wiring:** Nothing new
+ 
+| OLED pin | Nano pin |
+|---|---|
+
+ 
+**Library and setup:** The sketch continues to use the U8g2 Lib:
+ 
+```cpp
+
+```
+There is now extra code for the phases that are upcoming for the DFPlayer, that is denoted at the top called player state
+ 
+**How it works:**
+- First: set up the buttons to have function with the display, the left and right navigate left and right (and wrap when necessary) and the center button selects which will call the appropriate method based on the enumeration its on. in order to know where you are on the screen, there is a bubble that appears around the selected icon.
+- Test: the screen is navigateable by using the button to move the bubble around the screen. For the middle button test the choices are functioning by selecting the icon you are on to see the screen change.
+ 
+**Photo/Video of the working display:** ![Phase 3 UI](Images/Phase3_Display.jpeg)
+![Video of Functionality](Images/IMG_6305.MP4)
+ 
+**Code:** [new ui sketch](Firmware/Sketch_MP3_PLayer_UI.ino)
+[ditched sketch that uses bitmap](Firmware/MP3_Player_Toggles.ino)
+ 
+**Expected result:** The left and right buttons navigate around the screen and change the volume (when on the volume screen), and the center button selects the mode it is currently pointing to. The screen should change and be fluid as the buttons are being pressed.
+ 
+**Actual result:** The left and right button essentially moves the "bubble" around the display, wrapping when needed, to show which mode it is pointing to. Left and right also modifies the volume display when on the volume screen. When on the volume screen the center button goes back to the main track screen. When on the main track screen the center button will "select" the mode it is currently pointing to. This will essentially change the screen that corresponds with the modes function.
+ 
+**Problems and fixes:**
+- **Problem:** The initial image I had was not working, it was in the incorrect format. The bitmap was stored in flash and need an exta helper to map the bit to each pixel. I wanted to use an array of icons that can be cycled through depending on what buttons are being pressed. This was much more complicated and took up too much memory.
+- **Checks done:** Checked the display was still able to show text. isolated the display screen from the main loop and called function from setup method.
+- **Cause:** bitmap was not mapped properly
+- **Fix:** helper method
+**Lessons learned:**
+- memory may not have mattered before, but now it does the more I add to the microcontroller.
 ---
  
 ## Phase 4: Power Switch
  
-**Objective:** Add a switch to control power to the Nano.
+**Objective:** Add a switch to control power to the Microcontroller.
+ 
+Coming soon.
+
+## Phase 5: DFPlayer Mini
+ 
+**Objective:**
+ 
+Coming soon.
+
+## Phase 6: Start Up Screen
+ 
+**Objective:**
  
 Coming soon.
  
